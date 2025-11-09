@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Liên hệ — Trần Trung Kiên</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-neon">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Trần Trung Kiên</a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Trang chủ</a>
+        <a href="about.html" class="nav-link">Về tôi</a>
+        <a href="contact.html" class="nav-link active">Liên hệ</a>
+      </nav>
+      <button id="menu-toggle-3" class="menu-toggle" aria-label="Mở menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact container">
+      <h1 class="section-title">Liên hệ</h1>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Thông tin liên hệ</h3>
+          <p><strong>Email:</strong> <a href="mailto:occhoanshit@gmail.com">occhoanshit@gmail.com</a></p>
+          <p><strong>Facebook:</strong> <a href="https://www.facebook.com/sucvatchoida/" target="_blank" rel="noopener">sucvatchoida</a></p>
+          <p><strong>TikTok:</strong> <a href="https://www.tiktok.com/@occhoanshit" target="_blank" rel="noopener">@occhoanshit</a></p>
+        </div>
+
+        <form id="contact-form" class="contact-form" onsubmit="submitContact(event)">
+          <label for="name">Họ tên</label>
+          <input id="name" name="name" type="text" placeholder="Tên của bạn" required>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="Email của bạn" required>
+
+          <label for="message">Tin nhắn</label>
+          <textarea id="message" name="message" rows="5" placeholder="Viết điều gì đó..." required></textarea>
+
+          <button type="submit" class="btn btn-primary">Gửi tin nhắn</button>
+          <p class="form-note">* Đây là demo form. Nếu muốn nhận email thực, cấu hình server gửi mail hoặc dùng Formspree / Netlify Forms.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year-3"></span> Trần Trung Kiên.</p>
+      <nav class="footer-nav">
+        <a href="index.html">Trang chủ</a>
+        <a href="about.html">Về tôi</a>
+        <a href="contact.html">Liên hệ</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

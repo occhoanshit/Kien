@@ -1,0 +1,120 @@
+/* styles.css - phong cách Neon Năng động */
+/* Font: Poppins */
+:root{
+  --bg:#0b0f14;
+  --card:#0f1620;
+  --muted:#b6c6d8;
+  --neon-1:#00ffd5;
+  --neon-2:#6a5cff;
+  --accent:#00ffd5;
+  --glass: rgba(255,255,255,0.04);
+  --glass-2: rgba(255,255,255,0.03);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:'Poppins',system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;
+  background: radial-gradient(circle at 10% 10%, rgba(106,92,255,0.08), transparent 10%),
+              linear-gradient(180deg, rgba(6,8,12,1) 0%, rgba(11,15,20,1) 100%);
+  color: #eaf2ff;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.45;
+}
+
+/* Containers */
+.container{max-width:1100px;margin:0 auto;padding:1rem}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:linear-gradient(180deg, rgba(0,0,0,0.2), rgba(0,0,0,0.05));backdrop-filter: blur(6px);box-shadow:0 6px 24px rgba(2,6,10,0.5)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:0.8rem 0}
+.brand{font-weight:800;color:var(--neon-2);text-decoration:none;font-size:1.1rem;letter-spacing:0.4px}
+.nav{display:flex;gap:1rem}
+.nav-link{color:var(--muted);text-decoration:none;padding:0.4rem 0.6rem;border-radius:8px;transition:all .2s}
+.nav-link:hover{color:#fff;transform:translateY(-2px)}
+.nav-link.active{background:linear-gradient(90deg, rgba(106,92,255,0.12), rgba(0,255,213,0.06));box-shadow:0 6px 18px rgba(106,92,255,0.06);color:#fff}
+
+/* Menu toggle for small screens */
+.menu-toggle{display:none;background:transparent;border:0;color:var(--muted);font-size:1.1rem}
+@media(max-width:880px){
+  .nav{display:none}
+  .menu-toggle{display:block}
+}
+
+/* Hero */
+.hero{padding:3.2rem 0;position:relative;overflow:hidden}
+.hero-inner{display:flex;gap:2rem;align-items:center}
+.hero-left{flex:1;min-width:260px}
+.hero-right{width:320px;display:flex;flex-direction:column;align-items:center;gap:1rem}
+
+/* Headline */
+.glow{font-size:2.1rem;margin:0 0 .6rem;color:#fff;text-shadow:0 4px 28px rgba(106,92,255,0.25)}
+.highlight{background:linear-gradient(90deg,var(--neon-1),var(--neon-2));-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800}
+.lead{color:var(--muted);margin:0 0 1rem}
+
+/* Buttons */
+.btn{display:inline-block;padding:.6rem 1rem;border-radius:12px;font-weight:600;text-decoration:none;border:0;cursor:pointer}
+.btn-primary{background:linear-gradient(90deg,var(--neon-1),var(--neon-2));color:#041022;box-shadow:0 8px 30px rgba(106,92,255,0.12);transition:transform .14s}
+.btn-primary:hover{transform:translateY(-4px)}
+.btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+/* Info cards */
+.info-cards{display:flex;gap:.6rem;margin-top:1.2rem;flex-wrap:wrap}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:.6rem .8rem;border-radius:12px;min-width:150px;backdrop-filter:blur(6px);box-shadow:0 6px 18px rgba(2,6,10,0.6)}
+.card strong{display:block;color:var(--muted);font-size:.82rem}
+.card span{font-weight:600;color:#fff}
+
+/* Avatar */
+.avatar-wrap{position:relative;width:240px;height:240px;display:flex;align-items:center;justify-content:center}
+.avatar{width:210px;height:210px;border-radius:18px;object-fit:cover;border:6px solid rgba(255,255,255,0.04);box-shadow:0 10px 40px rgba(106,92,255,0.12);transform:translateY(0);transition:transform .5s}
+.avatar:hover{transform:translateY(-8px) rotate(-1.6deg)}
+.avatar-ring{position:absolute;inset:auto auto 4px 4px;width:260px;height:260px;border-radius:26px;border:2px solid rgba(106,92,255,0.14);filter:blur(10px);pointer-events:none;transform:rotate(6deg)}
+.socials{display:flex;gap:.6rem;flex-direction:column;margin-top:8px}
+.socials a{display:inline-block;padding:.4rem .6rem;border-radius:8px;text-decoration:none;background:linear-gradient(90deg, rgba(106,92,255,0.06), rgba(0,255,213,0.03));color:var(--muted);font-weight:600}
+
+/* Wave background */
+.wave-bg{position:absolute;right:-10%;top:0;width:60%;height:120%;background:radial-gradient(circle at 30% 20%, rgba(106,92,255,0.08), transparent 10%), linear-gradient(90deg, rgba(0,255,213,0.03), rgba(106,92,255,0.03));transform:skewX(-10deg);pointer-events:none;}
+
+/* Features */
+.features{padding:2.4rem 0}
+.section-title{font-size:1.25rem;margin-bottom:1rem;color:var(--neon-2)}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.feature{background:var(--card);padding:1rem;border-radius:12px;min-height:120px;box-shadow:0 8px 24px rgba(2,6,10,0.6)}
+.feature h3{margin:0 0 .6rem;color:var(--neon-1)}
+
+/* About page */
+.about-grid{display:grid;grid-template-columns:240px 1fr;gap:1.2rem;align-items:center}
+.about-avatar{width:100%;border-radius:14px;border:6px solid rgba(255,255,255,0.03)}
+@media(max-width:880px){
+  .hero-inner{flex-direction:column-reverse;align-items:center}
+  .hero-right{width:100%}
+  .feature-grid{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr; text-align:center}
+  .about-right{text-align:left}
+}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:360px 1fr;gap:1.2rem}
+.contact-card{background:var(--card);padding:1rem;border-radius:12px}
+.contact-form{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:1rem;border-radius:12px;display:flex;flex-direction:column;gap:.6rem}
+.contact-form input,.contact-form textarea{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:.6rem;border-radius:8px;color:#eaf2ff;outline:none}
+.contact-form input:focus,.contact-form textarea:focus{box-shadow:0 8px 28px rgba(106,92,255,0.06);border-color:rgba(106,92,255,0.24)}
+
+/* Footer */
+.site-footer{margin-top:2rem;padding:1.2rem 0;border-top:1px solid rgba(255,255,255,0.03)}
+.footer-inner{display:flex;justify-content:space-between;align-items:center}
+.footer-nav a{color:var(--muted);text-decoration:none;margin-left:1rem}
+
+/* Small animations */
+@keyframes floaty {
+  0%{transform:translateY(0)}
+  50%{transform:translateY(-8px)}
+  100%{transform:translateY(0)}
+}
+.avatar{animation:floaty 6s ease-in-out infinite}
+
+/* Utility */
+.lead small{color:var(--muted)}
+.form-note{font-size:.85rem;color:var(--muted);margin-top:.6rem}
